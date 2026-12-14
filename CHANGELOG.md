@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/wsdjeg/cpicker.nvim/compare/v2.0.0...v2.0.1) (2026-12-14)
+
+
+### Documentation
+
+* add agent guide ([cc933f7](https://github.com/wsdjeg/cpicker.nvim/commit/cc933f77f31fb77bb5738ee4bf29418db7a03002))
+
 ## [2.0.0](https://github.com/wsdjeg/cpicker.nvim/compare/v1.1.0...v2.0.0) (2026-07-21)
 
 
